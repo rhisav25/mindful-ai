@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.crx
+*.pem
+*.zip
+
+# Vite / CRXJS
+.vite/
+
+# Test output
+coverage/
+playwright-report/
+test-results/
+.playwright/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Env
+.env
+.env.local
+
+# Original spec source (SPEC.md is the canonical, committed version)
+*.docx

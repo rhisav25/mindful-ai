@@ -1,0 +1,17 @@
+{
+  "id": "penguin",
+  "label": "Penguin on an iceberg",
+  "description": "A penguin whose iceberg melts as your daily AI usage climbs.",
+  "author": "Mindful AI",
+  "license": "Placeholder art — replace with your own.",
+  "thresholds": {
+    "happy": "< 0.5",
+    "worried": "< 1.0",
+    "sad": ">= 1.0"
+  },
+  "assets": {
+    "happy": "happy.png",
+    "worried": "worried.png",
+    "sad": "sad.png"
+  }
+}

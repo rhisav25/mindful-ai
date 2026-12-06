@@ -1,0 +1,148 @@
+/* Styles for the in-page widget. Injected into a shadow root, so selectors are
+   simple and scoped by the root; they can't leak into (or be clobbered by) the
+   host page. */
+
+:host,
+.ma-root {
+  all: initial;
+}
+
+.ma-root {
+  position: fixed;
+  z-index: 2147483647;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #0c4a6e;
+  user-select: none;
+}
+
+.ma-card {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(6px);
+  border: 1px solid #e0f2fe;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px rgba(12, 74, 110, 0.18);
+  padding: 12px;
+  width: 220px;
+}
+
+.ma-handle {
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ma-handle:active {
+  cursor: grabbing;
+}
+
+.ma-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  object-fit: cover;
+  background: #e0f2fe;
+  transition: opacity 0.4s ease;
+  flex: none;
+}
+
+.ma-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.ma-caption {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0 0 2px;
+  line-height: 1.2;
+}
+
+.ma-energy {
+  font-size: 12px;
+  color: #0369a1;
+  margin: 0;
+}
+
+.ma-mood-happy .ma-caption {
+  color: #15803d;
+}
+.ma-mood-worried .ma-caption {
+  color: #b45309;
+}
+.ma-mood-sad .ma-caption {
+  color: #b91c1c;
+}
+
+.ma-details {
+  margin-top: 10px;
+  border-top: 1px solid #e0f2fe;
+  padding-top: 8px;
+}
+
+.ma-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  padding: 2px 0;
+}
+
+.ma-row span:last-child {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.ma-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.ma-btn {
+  flex: 1;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid #bae6fd;
+  background: #f0f9ff;
+  color: #0369a1;
+  cursor: pointer;
+}
+
+.ma-btn:hover {
+  background: #e0f2fe;
+}
+
+.ma-badge {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(12, 74, 110, 0.25);
+  background: #fff;
+  overflow: hidden;
+}
+
+.ma-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ma-collapse {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: none;
+  background: #0ea5e9;
+  color: #fff;
+  font-size: 12px;
+  line-height: 1;
+  cursor: pointer;
+}
